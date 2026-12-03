@@ -1,0 +1,7 @@
+{
+  "name": "quota-viewer",
+  "version": "1.0.0",
+  "description": "Visualizador rápido e fácil da cota de uso do Antigravity (Gemini, Claude e GPT) com barras de progresso, tempo de reset e projeção semanal.",
+  "logo": "assets/logo.svg",
+  "author": "Ricardo Gimenez"
+}
