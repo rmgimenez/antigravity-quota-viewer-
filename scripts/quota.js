@@ -187,11 +187,11 @@ function renderLive(data) {
   for (const group of groups) {
     console.log(`${group.name}`);
     for (const bucket of group.buckets || []) {
-      const pct = Math.round((bucket.remaining_fraction ?? 0) * 100);
+      const pct = formatPct(bucket).padStart(7);
       const label = bucket.window === '5h' ? '5 horas' : bucket.window === 'weekly' ? 'Semanal' : bucket.name;
       const bar = formatBar(bucket.remaining_fraction);
       const reset = formatReset(bucket.reset_time);
-      console.log(`  ${label.padEnd(8)} ${bar} ${String(pct).padStart(3)}% restante  | reset: ${reset}`);
+      console.log(`  ${label.padEnd(8)} ${bar} ${pct} restante  | reset: ${reset}`);
       if (bucket.window === 'weekly') {
         const runwayText = formatWeeklyRunwayLong(estimateWeeklyRunway(bucket));
         if (runwayText) {
@@ -221,10 +221,10 @@ function renderCache() {
 
   for (const [label, bucket, isWeekly] of entries) {
     if (!bucket) continue;
-    const pct = Math.round((bucket.remaining_fraction ?? 0) * 100);
+    const pct = formatPct(bucket).padStart(7);
     const bar = formatBar(bucket.remaining_fraction);
     const reset = formatReset(bucket.reset_time);
-    console.log(`  ${label.padEnd(24)} ${bar} ${String(pct).padStart(3)}% restante  | reset: ${reset}`);
+    console.log(`  ${label.padEnd(24)} ${bar} ${pct} restante  | reset: ${reset}`);
     if (isWeekly) {
       const runwayText = formatWeeklyRunwayLong(estimateWeeklyRunway(bucket, updatedAtNum));
       if (runwayText) {
@@ -280,7 +280,7 @@ function readStdinJson(timeoutMs = 150) {
 
 function formatPct(bucket) {
   const frac = getRemainingFraction(bucket);
-  return frac == null ? '--' : `${Math.round(frac * 100)}%`;
+  return frac == null ? '--' : `${(frac * 100).toFixed(2).replace('.', ',')}%`;
 }
 
 function formatGroupStatus(prefix, b5h, bWeekly, updatedAt = 0) {

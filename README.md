@@ -15,7 +15,7 @@ Plugin leve e sem dependências externas (apenas Node.js) para visualizar a cota
 ### Na `statusLine` do `agy` (terminal)
 
 ```text
-Gemini 5h: 81% (reset 2h 21m) · Sem: 58% (reset 4d 17h · dura ~3d 2h) | 3p: 100%/100%
+Gemini 5h: 81,00% (reset 2h 21m) · Sem: 58,00% (reset 4d 17h · dura ~3d 2h) | 3p: 100,00%/100,00%
 ```
 
 ### Via `/cota` ou CLI
@@ -24,13 +24,13 @@ Gemini 5h: 81% (reset 2h 21m) · Sem: 58% (reset 4d 17h · dura ~3d 2h) | 3p: 10
 === Cota de Uso do Antigravity ===
 
 Gemini Models
-  Semanal  [███████░░░░░]  58% restante  | reset: em 4d 17h (08/12, 08:40)
+  Semanal  [███████░░░░░]  58,00% restante  | reset: em 4d 17h (08/12, 08:40)
   Ritmo    ~3d 2h no ritmo atual (acaba antes do reset)
-  5 horas  [██████████░░]  80% restante  | reset: em 2h 21m (03/12, 17:38)
+  5 horas  [██████████░░]  80,00% restante  | reset: em 2h 21m (03/12, 17:38)
 
 Claude and GPT models
-  Semanal  [████████████] 100% restante  | reset: sem uso ativo
-  5 horas  [████████████] 100% restante  | reset: sem uso ativo
+  Semanal  [████████████] 100,00% restante  | reset: sem uso ativo
+  5 horas  [████████████] 100,00% restante  | reset: sem uso ativo
 ```
 
 ## Instalação em outras máquinas
