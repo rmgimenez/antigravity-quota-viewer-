@@ -40,18 +40,18 @@ Claude and GPT models
 Via `agy`:
 
 ```bash
-agy plugin install <URL_DO_REPO>
+agy plugin install https://github.com/rmgimenez/antigravity-quota-viewer-
 ```
 
 Ou clonando diretamente na pasta global de plugins:
 
 - **Windows (PowerShell):**
   ```powershell
-  git clone <URL_DO_REPO> "$env:USERPROFILE\.gemini\config\plugins\quota-viewer"
+  git clone https://github.com/rmgimenez/antigravity-quota-viewer- "$env:USERPROFILE\.gemini\config\plugins\quota-viewer"
   ```
 - **macOS / Linux:**
   ```bash
-  git clone <URL_DO_REPO> "$HOME/.gemini/config/plugins/quota-viewer"
+  git clone https://github.com/rmgimenez/antigravity-quota-viewer- "$HOME/.gemini/config/plugins/quota-viewer"
   ```
 
 ### 2. Ativar a `statusLine` no `agy` (opcional)
